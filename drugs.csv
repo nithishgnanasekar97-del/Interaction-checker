@@ -1,0 +1,128 @@
+drugs,interacting_drug,severity,potential_adr,mechanism,monitoring,reference
+Warfarin,Aspirin,Major,Increased bleeding risk,Additive anticoagulant and antiplatelet effects,Monitor bleeding signs and INR,Drug interaction evidence to be verified
+Warfarin,Ibuprofen,Major,Increased bleeding risk,Additive effects on haemostasis,Monitor bleeding signs and INR,Verify clinical reference
+Warfarin,Amiodarone,Major,Increased warfarin effect and bleeding risk,Inhibition of warfarin metabolism,Monitor INR,Verify clinical reference
+Apixaban,Ketoconazole,Major,Increased apixaban exposure,Strong CYP3A4 and P-gp inhibition,Monitor bleeding risk,Verify clinical reference
+Rivaroxaban,Rifampicin,Major,Reduced anticoagulant effect,Strong CYP3A4 and P-gp induction,Monitor anticoagulant efficacy,Verify clinical reference
+Warfarin,Metronidazole,Major,Increased bleeding risk,Inhibition of warfarin metabolism,Monitor INR and bleeding,Verify prescribing information
+Warfarin,Fluconazole,Major,Increased bleeding risk,Inhibition of warfarin metabolism,Monitor INR,Verify prescribing information
+Warfarin,Ciprofloxacin,Moderate or major,Increased INR and bleeding risk,Possible effects on warfarin metabolism,Monitor INR,Verify clinical evidence
+Warfarin,Trimethoprim-Sulfamethoxazole,Major,Increased bleeding risk,Inhibition of warfarin metabolism,Monitor INR,Verify prescribing information
+Warfarin,Azithromycin,Moderate,Possible increased INR,Possible metabolic and intestinal flora effects,Monitor INR,Verify clinical evidence
+Warfarin,Paracetamol,Moderate,Increased INR with repeated use,Possible effect on vitamin K cycle,Monitor INR,Verify clinical evidence
+Warfarin,Omeprazole,Moderate,Possible increased INR,Possible metabolic interaction,Monitor INR,Verify clinical evidence
+Warfarin,Allopurinol,Moderate,Possible increased anticoagulant effect,Possible metabolic interaction,Monitor INR,Verify clinical evidence
+Warfarin,Vitamin K,Major,Reduced anticoagulant effect,Reversal of vitamin K antagonism,Monitor INR,Verify clinical evidence
+Warfarin,Phenytoin,Variable,Altered anticoagulant effect,Complex metabolic and protein-binding interaction,Monitor INR,Verify clinical evidence
+Heparin,Aspirin,Major,Increased bleeding risk,Additive anticoagulant and antiplatelet effects,Monitor bleeding,Verify prescribing information
+Heparin,Clopidogrel,Major,Increased bleeding risk,Additive antiplatelet and anticoagulant effects,Monitor bleeding,Verify prescribing information
+Heparin,Ibuprofen,Major,Increased bleeding risk,Platelet inhibition and gastrointestinal injury,Monitor bleeding,Verify prescribing information
+Heparin,Warfarin,Major,Increased bleeding risk,Additive anticoagulant effects,Monitor coagulation and bleeding,Verify clinical protocol
+Heparin,Nitroglycerin,Interaction documented,Possible reduced heparin effect,Possible pharmacodynamic interaction,Monitor aPTT or anti-Xa as appropriate,Verify clinical evidence
+Enoxaparin,Aspirin,Major,Increased bleeding risk,Additive anticoagulant and antiplatelet effects,Monitor bleeding,Verify prescribing information
+Enoxaparin,Clopidogrel,Major,Increased bleeding risk,Additive antiplatelet and anticoagulant effects,Monitor bleeding,Verify prescribing information
+Enoxaparin,Ibuprofen,Major,Increased bleeding risk,Platelet inhibition and gastrointestinal injury,Monitor bleeding,Verify prescribing information
+Enoxaparin,Warfarin,Major,Increased bleeding risk,Additive anticoagulant effects,Monitor bleeding and coagulation,Verify clinical protocol
+Enoxaparin,Other anticoagulants,Avoid routine combination,Increased bleeding risk,Additive anticoagulant effects,Monitor bleeding,Verify prescribing information
+Warfarin,Clarithromycin,Potential interaction,Increased INR and bleeding risk,Possible inhibition of warfarin metabolism,Monitor INR,DailyMed warfarin label
+Warfarin,Erythromycin,Potential interaction,Increased INR and bleeding risk,Possible metabolic interaction,Monitor INR,DailyMed warfarin label
+Warfarin,Voriconazole,Potential interaction,Increased INR and bleeding risk,CYP2C9 inhibition,Monitor INR,DailyMed warfarin label
+Warfarin,Miconazole,Potential interaction,Increased INR and bleeding risk,CYP2C9 inhibition,Monitor INR,DailyMed warfarin label
+Warfarin,Fluvastatin,Potential interaction,Increased INR,Possible metabolic interaction,Monitor INR,DailyMed warfarin label
+Warfarin,Fluvoxamine,Potential interaction,Increased INR and bleeding risk,Enzyme inhibition,Monitor INR,DailyMed warfarin label
+Warfarin,Phenobarbital,Potential interaction,Reduced anticoagulant effect,Enzyme induction,Monitor INR,DailyMed warfarin label
+Warfarin,Rifampin,Potential interaction,Reduced anticoagulant effect,Enzyme induction,Monitor INR,DailyMed warfarin label
+Warfarin,Bosentan,Potential interaction,Reduced anticoagulant effect,Enzyme induction,Monitor INR,DailyMed warfarin label
+Warfarin,Prednisone,Potential interaction,Altered INR,Possible metabolic interaction,Monitor INR,DailyMed warfarin label
+Warfarin,Efavirenz,Potential interaction,Altered anticoagulant effect,Enzyme induction or inhibition,Monitor INR,DailyMed warfarin label
+Warfarin,Propafenone,Potential interaction,Increased anticoagulant effect,Possible metabolic interaction,Monitor INR,DailyMed warfarin label
+Warfarin,Diltiazem,Potential interaction,Altered INR,Possible metabolic interaction,Monitor INR,DailyMed warfarin label
+Warfarin,Verapamil,Potential interaction,Altered INR,Possible metabolic interaction,Monitor INR,DailyMed warfarin label
+Warfarin,Atorvastatin,Potential interaction,Altered INR,Possible metabolic interaction,Monitor INR,DailyMed warfarin label
+Heparin,Indomethacin,Potential interaction,Increased bleeding risk,Platelet function inhibition,Monitor bleeding,DailyMed heparin label
+Heparin,Celecoxib,Potential interaction,Increased bleeding risk,Possible impairment of haemostasis,Monitor bleeding,DailyMed heparin label
+Heparin,Dipyridamole,Potential interaction,Increased bleeding risk,Platelet inhibition,Monitor bleeding,DailyMed heparin label
+Heparin,Hydroxychloroquine,Potential interaction,Increased bleeding risk,Interference with platelet aggregation,Monitor bleeding,DailyMed heparin label
+Heparin,Abciximab,Potential interaction,Increased bleeding risk,Glycoprotein IIb IIIa inhibition,Monitor bleeding,DailyMed heparin label
+Heparin,Eptifibatide,Potential interaction,Increased bleeding risk,Glycoprotein IIb IIIa inhibition,Monitor bleeding,DailyMed heparin label
+Heparin,Tirofiban,Potential interaction,Increased bleeding risk,Glycoprotein IIb IIIa inhibition,Monitor bleeding,DailyMed heparin label
+Heparin,Tetracycline,Potential interaction,Reduced anticoagulant effect,Possible antagonism of heparin action,Monitor aPTT,DailyMed heparin label
+Heparin,Digoxin,Potential interaction,Reduced anticoagulant effect,Possible antagonism of heparin action,Monitor aPTT,DailyMed heparin label
+Heparin,Nitroglycerin,Potential interaction,Reduced aPTT response,Possible interference with heparin action,Monitor aPTT,DailyMed heparin label
+Enoxaparin,Ketorolac,Potential interaction,Increased bleeding risk,Platelet inhibition and gastrointestinal injury,Monitor bleeding,DailyMed enoxaparin label
+Enoxaparin,Dipyridamole,Potential interaction,Increased bleeding risk,Platelet inhibition,Monitor bleeding,DailyMed enoxaparin label
+Enoxaparin,Sulfinpyrazone,Potential interaction,Increased bleeding risk,Interference with platelet function,Monitor bleeding,DailyMed enoxaparin label
+Enoxaparin,Salicylates,Potential interaction,Increased bleeding risk,Platelet function inhibition,Monitor bleeding,DailyMed enoxaparin label
+Enoxaparin,Other anticoagulants,Potential interaction,Increased bleeding risk,Additive anticoagulant effects,Monitor bleeding and coagulation,DailyMed enoxaparin label
+Argatroban,Heparin,Transition caution,Combined anticoagulant effect and prolonged aPTT,Residual heparin effect,Allow aPTT to decrease before starting argatroban,Argatroban prescribing information
+Argatroban,Warfarin,Monitoring interaction,Prolonged PT and INR,Combined effects on coagulation tests,Monitor PT and INR during transition,Argatroban prescribing information
+Argatroban,Alteplase,Not established,Potential increased bleeding risk,Combined anticoagulant and thrombolytic effects,Monitor for bleeding,Argatroban prescribing information
+Argatroban,Tenecteplase,Not established,Potential increased bleeding risk,Combined anticoagulant and thrombolytic effects,Monitor for bleeding,Argatroban prescribing information
+Argatroban,Abciximab,Not established,Potential increased bleeding risk,Combined anticoagulant and platelet inhibition,Monitor for bleeding,Argatroban prescribing information
+Argatroban,Eptifibatide,Not established,Potential increased bleeding risk,Combined anticoagulant and platelet inhibition,Monitor for bleeding,Argatroban prescribing information
+Argatroban,Tirofiban,Not established,Potential increased bleeding risk,Combined anticoagulant and platelet inhibition,Monitor for bleeding,Argatroban prescribing information
+Fondaparinux,Piroxicam,Bleeding-risk caution,Potential increased hemorrhage risk,NSAID-related impairment of haemostasis,Monitor bleeding,ARIXTRA prescribing information
+Fondaparinux,Other anticoagulants,Bleeding-risk caution,Potential increased hemorrhage risk,Additive anticoagulant effects,Monitor bleeding,ARIXTRA prescribing information
+Fondaparinux,Platelet inhibitors,Bleeding-risk caution,Potential increased hemorrhage risk,Impaired platelet function,Monitor bleeding,ARIXTRA prescribing information
+Fondaparinux,Thrombolytic agents,Bleeding-risk caution,Potential increased hemorrhage risk,Combined anticoagulant and thrombolytic effects,Monitor bleeding,ARIXTRA prescribing information
+Bivalirudin,Heparin,Major bleeding risk,Increased bleeding,Combined anticoagulant effects,Monitor ACT and bleeding,Bivalirudin FDA prescribing information
+Bivalirudin,Warfarin,Major bleeding risk,Increased bleeding,Combined anticoagulant effects,Monitor INR and bleeding,Bivalirudin FDA prescribing information
+Bivalirudin,Alteplase,Major bleeding risk,Increased bleeding,Combined anticoagulant and thrombolytic effects,Monitor bleeding,Bivalirudin FDA prescribing information
+Bivalirudin,Ticagrelor,Combination caution,Potential increased bleeding risk,Combined anticoagulant and antiplatelet effects,Monitor bleeding,Bivalirudin prescribing information
+Bivalirudin,Clopidogrel,Combination caution,Potential increased bleeding risk,Combined anticoagulant and antiplatelet effects,Monitor bleeding,Bivalirudin prescribing information
+Bivalirudin,Abciximab,Combination caution,Potential increased bleeding risk,Combined anticoagulant and platelet inhibition,Monitor bleeding,Bivalirudin prescribing information
+Bivalirudin,Eptifibatide,Combination caution,Potential increased bleeding risk,Combined anticoagulant and platelet inhibition,Monitor bleeding,Bivalirudin prescribing information
+Bivalirudin,Tirofiban,Combination caution,Potential increased bleeding risk,Combined anticoagulant and platelet inhibition,Monitor bleeding,Bivalirudin prescribing information
+Desirudin,Unfractionated heparin,Not recommended in specified prophylaxis settings,Increased bleeding and prolonged aPTT,Additive anticoagulant effects,Monitor aPTT and bleeding,Iprivask FDA prescribing information
+Desirudin,Enoxaparin,Not recommended in specified prophylaxis settings,Increased bleeding risk,Additive anticoagulant effects,Monitor bleeding,Iprivask FDA prescribing information
+Desirudin,Warfarin,Combination caution,Increased anticoagulant effect,Combined inhibition of haemostasis,Monitor PT INR and aPTT,Iprivask FDA prescribing information
+Desirudin,Alteplase,Combination caution,Increased bleeding risk,Combined anticoagulant and thrombolytic effects,Monitor bleeding,Iprivask FDA prescribing information
+Desirudin,Dextran 40,Combination caution,Increased bleeding risk,Effects on haemostasis,Monitor bleeding,Iprivask FDA prescribing information
+Desirudin,Systemic glucocorticoids,Combination caution,Potential increased hemorrhage risk,Possible effects on haemostasis,Monitor bleeding,Iprivask FDA prescribing information
+Desirudin,Clopidogrel,Insufficient combination evidence,Potential increased bleeding risk,Antiplatelet and anticoagulant effects,Monitor bleeding,Revasc EMA product information
+Desirudin,NSAIDs,Combination caution,Increased bleeding risk,Platelet and gastrointestinal effects,Monitor bleeding,Revasc EMA product information
+Clopidogrel,Omeprazole,Major,Reduced antiplatelet effect and possible risk of clot formation,CYP2C19 inhibition reduces formation of clopidogrel active metabolite,Monitor for reduced antiplatelet response,DailyMed Clopidogrel Prescribing Information
+Clopidogrel,Esomeprazole,Major,Reduced antiplatelet effect and possible risk of clot formation,CYP2C19 inhibition reduces formation of clopidogrel active metabolite,Monitor for reduced antiplatelet response,DailyMed Clopidogrel Prescribing Information
+Clopidogrel,Naproxen,Moderate,Increased gastrointestinal bleeding risk,NSAID-related gastrointestinal injury combined with platelet inhibition,Monitor for gastrointestinal bleeding,EMA Clopidogrel Product Information
+Clopidogrel,Ibuprofen,Moderate,Increased gastrointestinal bleeding risk,NSAID-related gastrointestinal injury combined with platelet inhibition,Monitor for gastrointestinal bleeding,DailyMed Clopidogrel Prescribing Information
+Clopidogrel,Sertraline,Moderate,Increased bleeding risk,SSRI reduces platelet serotonin uptake and affects platelet function,Monitor for bruising and bleeding,DailyMed Clopidogrel Prescribing Information
+Clopidogrel,Fluoxetine,Moderate,Increased bleeding risk,SSRI affects platelet activation and may increase bleeding,Monitor for bruising and bleeding,DailyMed Clopidogrel Prescribing Information
+Clopidogrel,Rifampicin,Potentially significant,Increased clopidogrel active metabolite and bleeding risk,CYP2C19 induction increases formation of active metabolite,Monitor for bleeding,EMA Clopidogrel Product Information
+Clopidogrel,Morphine,Potentially significant,Reduced or delayed clopidogrel absorption and antiplatelet effect,Opioid-related delayed gastric emptying reduces absorption,Monitor clinical antiplatelet response,DailyMed Clopidogrel Prescribing Information
+Clopidogrel,Repaglinide,Major,Increased repaglinide exposure and hypoglycaemia risk,Clopidogrel metabolite inhibits CYP2C8 and increases repaglinide concentration,Monitor blood glucose and hypoglycaemia,DailyMed Clopidogrel Prescribing Information
+Aspirin,Ibuprofen,Moderate,Reduced cardioprotective antiplatelet effect of aspirin,Ibuprofen can interfere with aspirin binding to platelet COX-1,Review administration timing and cardiovascular protection,FDA Ibuprofen Prescribing Information
+Aspirin,Naproxen,Moderate,Increased gastrointestinal irritation and bleeding risk,Combined gastrointestinal toxicity and effects on haemostasis,Monitor for gastrointestinal bleeding,FDA NSAID Prescribing Information
+Ticagrelor,Clarithromycin,Major,Increased ticagrelor exposure and bleeding or other adverse effects,Strong CYP3A inhibition reduces ticagrelor metabolism,Monitor for bleeding and adverse effects,FDA Ticagrelor Prescribing Information
+Ticagrelor,Ketoconazole,Major,Increased ticagrelor exposure and bleeding risk,Strong CYP3A inhibition reduces ticagrelor metabolism,Monitor for bleeding and adverse effects,FDA Ticagrelor Prescribing Information
+Ticagrelor,Rifampicin,Major,Reduced ticagrelor exposure and antiplatelet efficacy,Strong CYP3A induction increases ticagrelor metabolism,Monitor for reduced antiplatelet response,FDA Ticagrelor Prescribing Information
+Ticagrelor,Phenytoin,Major,Reduced ticagrelor exposure and antiplatelet efficacy,Strong CYP3A induction increases ticagrelor metabolism,Monitor for reduced antiplatelet response,FDA Ticagrelor Prescribing Information
+Ticagrelor,Carbamazepine,Major,Reduced ticagrelor exposure and antiplatelet efficacy,Strong CYP3A induction increases ticagrelor metabolism,Monitor for reduced antiplatelet response,FDA Ticagrelor Prescribing Information
+Ticagrelor,Morphine,Potentially significant,Delayed and reduced ticagrelor absorption,Opioid-related delayed gastric emptying,Monitor clinical antiplatelet response,FDA Ticagrelor Prescribing Information
+Ticagrelor,Simvastatin,Major,Increased simvastatin concentration and risk of muscle toxicity,Ticagrelor inhibits CYP3A-mediated simvastatin metabolism,Monitor for muscle pain and CK when clinically indicated,FDA Ticagrelor Prescribing Information
+Ticagrelor,Digoxin,Moderate,Increased digoxin concentration and potential toxicity,Ticagrelor inhibits P-glycoprotein transport,Monitor digoxin levels,FDA Ticagrelor Prescribing Information
+Prasugrel,Ibuprofen,Increased bleeding risk,Increased gastrointestinal bleeding,NSAID-related gastrointestinal injury combined with platelet inhibition,Monitor for bruising and gastrointestinal bleeding,DailyMed Prasugrel Section 7.2
+Prasugrel,Naproxen,Increased bleeding risk,Increased gastrointestinal bleeding,NSAID-related gastrointestinal injury combined with platelet inhibition,Monitor for bruising and gastrointestinal bleeding,DailyMed Prasugrel Section 7.2
+Prasugrel,Morphine,Reduced antiplatelet effect,Delayed and reduced absorption of prasugrel active metabolite,Opioid-induced delayed gastric emptying,Monitor antiplatelet response,DailyMed Prasugrel Section 7.3
+Cilostazol,Ketoconazole,Increased drug exposure,Increased cilostazol concentration,CYP3A4 inhibition reduces cilostazol metabolism,Review dose and monitor adverse effects,DailyMed Cilostazol Section 7.1
+Cilostazol,Erythromycin,Increased drug exposure,Increased cilostazol concentration,CYP3A4 inhibition reduces cilostazol metabolism,Review dose and monitor adverse effects,DailyMed Cilostazol Section 7.1
+Cilostazol,Diltiazem,Increased drug exposure,Increased cilostazol concentration,CYP3A4 inhibition reduces cilostazol metabolism,Review dose and monitor adverse effects,DailyMed Cilostazol Section 7.1
+Cilostazol,Fluconazole,Increased drug exposure,Increased cilostazol exposure,CYP2C19 inhibition alters cilostazol metabolism,Review dose and monitor adverse effects,DailyMed Cilostazol Section 7.1
+Cilostazol,Omeprazole,Increased active metabolite exposure,Increased exposure to active cilostazol metabolite,CYP2C19 inhibition alters cilostazol metabolism,Review dose and monitor adverse effects,DailyMed Cilostazol Section 7.1
+Dipyridamole,Adenosine,Increased adenosine effects,Increased cardiovascular effects,Reduced adenosine breakdown and increased plasma adenosine,Monitor heart rate and blood pressure,DailyMed Dipyridamole Drug Interactions
+Dipyridamole,Regadenoson,Increased cardiovascular effects,Increased cardiovascular adverse effects during stress testing,Enhanced adenosinergic activity,Review dipyridamole use before stress testing,DailyMed Dipyridamole Drug Interactions
+Dipyridamole,Pyridostigmine,Potential reduced therapeutic effect,Possible worsening of myasthenia gravis,Dipyridamole may counteract anticholinesterase activity,Monitor muscle strength and symptoms,DailyMed Dipyridamole Drug Interactions
+Dipyridamole,Neostigmine,Potential reduced therapeutic effect,Possible worsening of myasthenia gravis,Dipyridamole may counteract anticholinesterase activity,Monitor muscle strength and symptoms,DailyMed Dipyridamole Drug Interactions
+Cangrelor,Clopidogrel,Reduced antiplatelet effect,Clopidogrel may have no antiplatelet effect during cangrelor infusion,Cangrelor interferes with the binding effect of thienopyridines at the P2Y12 receptor,Administer clopidogrel after cangrelor infusion is discontinued,DailyMed Kengreal Section 7.1
+Cangrelor,Prasugrel,Reduced antiplatelet effect,Prasugrel may have no antiplatelet effect during cangrelor infusion,Cangrelor interferes with the binding effect of thienopyridines at the P2Y12 receptor,Administer prasugrel after cangrelor infusion is discontinued,DailyMed Kengreal Section 7.1
+Vorapaxar,Ketoconazole,Increased drug exposure,Increased vorapaxar concentration and potential adverse effects,Strong CYP3A inhibition reduces vorapaxar metabolism,Avoid concomitant use,DailyMed Zontivity Section 7.1
+Vorapaxar,Clarithromycin,Increased drug exposure,Increased vorapaxar concentration and potential adverse effects,Strong CYP3A inhibition reduces vorapaxar metabolism,Avoid concomitant use,DailyMed Zontivity Section 7.1
+Vorapaxar,Rifampicin,Reduced drug exposure,Reduced vorapaxar concentration and potentially reduced antiplatelet effect,Strong CYP3A induction increases vorapaxar metabolism,Avoid concomitant use,DailyMed Zontivity Section 7.1
+Vorapaxar,Carbamazepine,Reduced drug exposure,Reduced vorapaxar concentration and potentially reduced antiplatelet effect,Strong CYP3A induction increases vorapaxar metabolism,Avoid concomitant use,DailyMed Zontivity Section 7.1
+Vorapaxar,Phenytoin,Reduced drug exposure,Reduced vorapaxar concentration and potentially reduced antiplatelet effect,Strong CYP3A induction increases vorapaxar metabolism,Avoid concomitant use,DailyMed Zontivity Section 7.1
+Vorapaxar,Digoxin,Increased peak digoxin concentration,Increased digoxin peak concentration,Vorapaxar weakly inhibits intestinal P-glycoprotein,Monitor digoxin as clinically indicated,DailyMed Zontivity Section 7.2
+Eptifibatide,Ibuprofen,Increased bleeding risk,Increased risk of bleeding,Combined effects on platelet function and haemostasis,Monitor for bleeding,DailyMed Eptifibatide Section 7.1
+Eptifibatide,Streptokinase,Increased bleeding risk,Potential increased risk of bleeding,Combined fibrinolytic activity and platelet inhibition,Monitor closely for bleeding,EMA Integrilin Section 4.5
+Eptifibatide,Abciximab,Combination should be avoided,Potential excessive platelet inhibition and bleeding,Concurrent inhibition of GP IIb/IIIa receptors,Do not combine with another GP IIb/IIIa inhibitor,DailyMed Eptifibatide Section 7.1
+Tirofiban,Alteplase,Combination not recommended,Potential increased risk of serious bleeding,Combined fibrinolytic activity and platelet inhibition,Monitor bleeding and avoid concomitant use,Aggrastat SmPC Section 4.5
+Tirofiban,Ibuprofen,Increased bleeding risk,Potential increased bleeding,Combined effects on platelet function and haemostasis,Monitor for bleeding,Aggrastat SmPC Section 4.5
+Tirofiban,Abciximab,Combination should be avoided,Potential excessive platelet inhibition and bleeding,Concurrent use of GP IIb/IIIa inhibitors,Do not combine with another parenteral GP IIb/IIIa inhibitor,Aggrastat SmPC Section 4.5
